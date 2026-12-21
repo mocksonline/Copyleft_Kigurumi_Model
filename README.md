@@ -1,6 +1,6 @@
 # Kigurumi_Model
 
-Kigurumi Model use copyleft licenzia. In this pack is simple Blender komplekt for make kigurumi mask. Including model charactera in Danika_Model.blend and Bool Knife in Bool_Knife.blend. One file to make the form, the other to cut the head.
+Kigurumi Model use copyleft licenzia. In this pack is simple Blender komplekt for make kigurumi mask. Including model charactera in Danika_Model.blend and Bool Knife in Bool_Model.blend. One file to make the form, the other to cut the head.
 
 The example here is Danica from Genshin Impact. Materials for this example come from online sources. They are not mine.
 
