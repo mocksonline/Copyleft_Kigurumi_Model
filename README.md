@@ -12,6 +12,6 @@ How to make a kigurumi mask
 5. Last of all, put the connectors on the upper part and do Boolean. Now you can test how the parts fit together.
 Copyleft licenzia
 
-CC BY-SA 4.0 is for my own work only: the head-cutting model in Bool_Knife.blend and the character mesh I made in Danika_Model.blend. The original Danica character design and the materials from online sources are not covered by this licenzia.
+CC BY-SA 4.0 is for my own work only: the head-cutting model in Bool_Model.blend and the character mesh I made in Danika_Model.blend. The original Danica character design and the materials from online sources are not covered by this licenzia.
 
 For the parts under this licenzia, you can use, remake and share them, also for commercial use. Give credit to the original author, keep the link to licenzia, and write what you changed. If you share your remake, use the same licenzia.
